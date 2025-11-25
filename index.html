@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Autobotfy</title>
+    <style>
+        :root {
+            --primary-color: #2563eb; /* Azul */
+            --text-color: #333;
+            --bg-color: #f4f4f9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .update-date {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .policy-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .contact-box {
+            background-color: #ebf2ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.8em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                padding: 15px;
+            }
+            .policy-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Política de Privacidade</h1>
+            <p class="update-date">Última atualização: <span id="data-hoje"></span></p>
+        </header>
+
+        <main class="policy-card">
+            <p>A sua privacidade é importante para nós. Esta política de privacidade explica como o <strong>Autobotfy</strong> coleta, usa e protege as informações dos usuários.</p>
+
+            <h2>1. Dados que Coletamos</h2>
+            <p>Para o funcionamento correto do bot, podemos coletar os seguintes dados limitados:</p>
+            <ul>
+                <li><strong>ID de Usuário e Servidor:</strong> Utilizados para salvar configurações específicas e preferências dentro do Autobotfy.</li>
+                <li><strong>Mensagens de Comando:</strong> O conteúdo das mensagens enviadas diretamente para acionar o bot.</li>
+                <li><strong>Logs de Erro:</strong> Informações técnicas anonimizadas para correção de bugs e melhorias.</li>
+            </ul>
+
+            <h2>2. Como Usamos seus Dados</h2>
+            <p>Os dados coletados são utilizados exclusivamente para:</p>
+            <ul>
+                <li>Executar as funcionalidades solicitadas pelo usuário no Autobotfy.</li>
+                <li>Manter a segurança e estabilidade do serviço.</li>
+                <li>Melhorar a experiência do usuário.</li>
+            </ul>
+            <p>Nós <strong>não vendemos</strong> nem compartilhamos seus dados com terceiros para fins de marketing.</p>
+
+            <h2>3. Armazenamento de Dados</h2>
+            <p>Os dados são armazenados de forma segura. Dados temporários são limpos periodicamente. Você pode solicitar a exclusão de todos os seus dados armazenados a qualquer momento.</p>
+
+            <h2>4. Seus Direitos</h2>
+            <p>Você tem o direito de:</p>
+            <ul>
+                <li>Solicitar uma cópia dos dados que temos sobre você.</li>
+                <li>Solicitar a exclusão completa dos seus dados (Direito ao Esquecimento).</li>
+                <li>Revogar a permissão de uso do bot a qualquer momento.</li>
+            </ul>
+
+            <h2>5. Alterações nesta Política</h2>
+            <p>Podemos atualizar esta política ocasionalmente. Recomendamos que você revise esta página periodicamente para verificar alterações.</p>
+
+            <div class="contact-box">
+                <h3>Dúvidas ou Solicitações?</h3>
+                <p>Para solicitar a exclusão de dados ou tirar dúvidas, entre em contato:</p>
+                <p><strong>Email:</strong> <a href="mailto:Forgezilla.ofc@gmail.com">Forgezilla.ofc@gmail.com</a></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; <span id="ano-atual"></span> Autobotfy. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Data automática
+        const data = new Date();
+        document.getElementById('data-hoje').textContent = data.toLocaleDateString('pt-BR');
+        document.getElementById('ano-atual').textContent = data.getFullYear();
+    </script>
+
+</body>
+</html>
